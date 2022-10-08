@@ -42,3 +42,5 @@ Onderstaande heb ik de beste idee(ën) uitgewerkt in een HiFi-wireframe.
 - 2x HiFi ruilproces component 
 <img width="250" alt="Screenshot 2022-10-08 at 18 30 51" src="https://user-images.githubusercontent.com/106346778/194717781-71743737-fdee-46a7-8301-3188deac0d9c.png">
 <img width="250" alt="Screenshot 2022-10-08 at 18 30 43" src="https://user-images.githubusercontent.com/106346778/194717782-1cac24a3-a19e-4fc4-929a-23b6d34c8206.png">
+
+## Breakdown schets
