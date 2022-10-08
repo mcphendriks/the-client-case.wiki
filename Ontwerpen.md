@@ -4,7 +4,8 @@ In de Ontwerpfase bevinden zich idee-schetsen, customer journey, breakdown chart
 Tijdens deze fase heb ik samen met een klasgenoot geanalyseerd wat de onderstaande user story precies betekend. Als ik deze user story analyseer, denk ik aan een overzichtspagina waar je een afbeelding kan uploaden, een click functie en een chatbox voor contact te leggen. Ook voor voorkom je met ruilen van plantjes klimaat impact. 
 * USER STORY: Als buurtbewoner van Amsterdam-Oost wil ik kunnen zien welke stekjes momenteel in de stekjeskast zitten, zodat ik kan overwegen een stekje in te ruilen
 
-## 8 Lofi schetsen
+## 8 LoFi-schetsen
+Onderstaande heb ik de 8 LoFi-schetsen geschets 
 <img width="500" alt="Screenshot 2022-09-23 at 10 18 08" src="https://user-images.githubusercontent.com/106346778/193309226-1594b4f2-4f1e-423e-97d0-52ba3f57c506.jpg">
 
 ## HiFi- wireframes 
