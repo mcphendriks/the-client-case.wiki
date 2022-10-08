@@ -10,6 +10,12 @@ Onderstaande heb ik de 8 LoFi-schetsen geschets
 
 <img width="500" alt="Screenshot 2022-09-23 at 10 18 08" src="https://user-images.githubusercontent.com/106346778/193309226-1594b4f2-4f1e-423e-97d0-52ba3f57c506.jpg">
 
+_#1  In schets 1 staat een verticale carrousel met plant afbeeldingen weergegeven met bullet navigator scroll effect aan de zijkant. Bij elke afbeelding staat in de rechterkant een click button.   #2 In schets 2 staat een horizontale swipi animation weergegeven met plant afbeeldingen met een click button. Deze button dient voor het ruilen van de planten 
+
+#3 In schets 3 staan verticale plant afbeeldingen  weergegeven. De afbeelding worden weergegeven in volledige grote op het scherm. Aan de rechterkant bevindt zich een swipe-navigator balk.  #4 In schets 4 staan plant zwevende afbeeldingen over de webpagina weergegeven met plant informatie onder de afbeeldingen.   #5 In schets 5 staat een huis vorm (triangel) weergeven. In de (Triangel) bevinden zich afbeeldingen van plantjes. Op de afbeeldingen staat de naam van de plants met plant informatie in de kleur oranje. Als je over de de oranje balk hovert vergroot de oranje balk zich, hierin wordt dan meer informatie weergeven over de plant. Aan de rechterkant bevindt zich een swipe-navigator balk.   #6 In schets 6 wordt een swipe carrousel met plant afbeeldingen weergegeven. (Tinder concept met matches)
+
+#7 In schets 7 staan assimetrische verticale plant afbeeldingen weergegeven met plant infromatie text aan de zijkant van de afbeeldingen.   #8 In schets 8 staan twee vierkante plant afbeeldingen naast elkaar weergeven. Met aan de zijkant zijkant een click button met ruilproces. _
+
 ## HiFi- wireframes 
 Onderstaande heb ik de beste idee(ën) uitgewerkt in een HiFi-wireframe.
 <img width="500" alt="Screenshot 2022-10-08 at 18 17 01" src="https://user-images.githubusercontent.com/106346778/194717526-bcb54278-1196-4a76-a649-18124290cbcc.png"> 
