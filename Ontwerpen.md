@@ -17,5 +17,5 @@ Onderstaande heb ik de beste idee(ën) uit uitgewerkt in een HiFi-wireframe.
 <img width="500" alt="Screenshot 2022-10-08 at 18 17 29" src="https://user-images.githubusercontent.com/106346778/194717523-2cc77782-3958-464e-b4ce-19e46bb3e8f5.png">
 
 - 2x HiFi ruilproces component 
-<img width="205" alt="Screenshot 2022-10-08 at 18 30 51" src="https://user-images.githubusercontent.com/106346778/194717781-71743737-fdee-46a7-8301-3188deac0d9c.png">
-<img width="264" alt="Screenshot 2022-10-08 at 18 30 43" src="https://user-images.githubusercontent.com/106346778/194717782-1cac24a3-a19e-4fc4-929a-23b6d34c8206.png">
+<img width="250" alt="Screenshot 2022-10-08 at 18 30 51" src="https://user-images.githubusercontent.com/106346778/194717781-71743737-fdee-46a7-8301-3188deac0d9c.png">
+<img width="250" alt="Screenshot 2022-10-08 at 18 30 43" src="https://user-images.githubusercontent.com/106346778/194717782-1cac24a3-a19e-4fc4-929a-23b6d34c8206.png">
