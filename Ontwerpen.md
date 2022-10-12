@@ -29,7 +29,7 @@ _<br>_
 <br>
 
 #7 In schets 7 staan assimetrische verticale plant afbeeldingen weergegeven met plant infromatie text aan de zijkant van de afbeeldingen. 
-<br>_
+<br>
 
   #8 In schets 8 staan twee vierkante plant afbeeldingen naast elkaar weergeven. Met aan de zijkant zijkant een click button met ruilproces.
 
