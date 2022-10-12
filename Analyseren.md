@@ -1,4 +1,3 @@
-ANALYSE 
 
 In de analysefase inventariseer ik wat er moet gebeuren om een taak uit te voeren.
 
