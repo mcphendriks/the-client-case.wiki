@@ -8,15 +8,9 @@ In de analysefase inventariseer ik wat er moet gebeuren om een taak uit te voere
 ## Mindmap
 
 _**Onderstaand staan een aantal mindmaps voor de briefing weergegeven, hierin staat zoveel mogelijk informatie, vragen voor de opdrachtgever.**_
-
-
 <img width="300" alt="Screenshot 2022-09-23 at 10 18 08" src="https://user-images.githubusercontent.com/106346778/192576778-6a05e2ac-9223-4495-878d-f64faebe2ec2.jpg">
-
 In deze mindmap heb ik een aantal vragen voorbereid zoals het opvragen van contactgegevens, welke eisen ze hanteren, achtergrondinformatie en wat de doelstellingen zijn. 
-
 <br>
-
-
 <img width="300" alt="Screenshot 2022-09-23 at 10 18 08" src="https://user-images.githubusercontent.com/106346778/192576812-21a026f0-a901-4a83-8d4b-ff1e4cbe0de0.jpg">
 
 <img width="300" alt="Screenshot 2022-09-23 at 10 18 08" src="https://user-images.githubusercontent.com/106346778/192576827-3e176389-416c-4102-b441-b7bc91d0f9c3.jpg">
@@ -33,6 +27,7 @@ Datum oplevering: 14-10-2022
 Contactgegevens:
 Mariska Gunsing: projectmedewerker (ma, di, woe, do) m.j.gunsing@hva.nl 06-4344 9449
 Melanie Verhoef: projectleider, ( ma, di, woe) m.d.verhoef@hva.nl 06-2115 8019
+<br>
 
 **De opdrachtgever:**
 De Buurtcampus is een plek waar iedereen zich welkom en uitgenodigd voelt om kennis op
@@ -41,6 +36,7 @@ exclusiever maken. Daarnaast bundelt de Buurtcampus Oost projecten van HvA, OBA 
 kennispartners en maakt deze zichtbaar voor de buurt. De projecten worden uitgevoerd door
 Studenten 
 <br> 
+
 **Opdrachtomschrijving**
 De Buurtcampus wil een digitaal platform rondom stekjesbieb. De stekjesbied moet worden
 voorzien van een ruilproces, workshops, inschrijvingen, communicatie, QR-code. Dit
@@ -48,6 +44,7 @@ platform moet ervoor zorgen dat buurtbewoners met elkaar verbinden en tegelijker
 met een duurzame manieren met planten wordt omgegaan. De opdrachtgever heeft veel
 ruimte gegeven voor eigeninvullen.
 <br>
+
 **Aanleiding**
 De buurtcampus Oost wil graag buurtbewoners van Amsterdam Oost in verbinden brengen.
 Dit willen ze bewerkstelligen door middel van een stekjesbieb in de ObA. Ze willen graag alle
@@ -63,6 +60,7 @@ Doelstelling
 De buurtcampus Oost wil een duurzame wijk, vitaliteit creëren en mensen verbinden. Het
 platform moet ervoor zorgen dat de interactie tussen buurtbewoners groeit. De buurtcampus
 Oost wil studenten bundelen om het online platform te realiseren.
+<br>
 
 ***Oplevering***
 Voor de oplevering heeft elk teamslid gekozen voor user story. Tessa &amp; Merel Hebben
@@ -73,6 +71,7 @@ Michelle en Jalal zullen een online platform bouwen, waarin een ruilproces wordt
 weergeven. In dit proces worden stekjes weergeven die momenteel in de stekjes-kast zitten,
 zodat buurtbewoners kunnen overwegen een stekje om te ruilen. Hierin zullen wij de tone of
 voice en huisstijl behouden van de Buurt Campus.
+<br>
 
 ***Randvoorwaarden***
 
@@ -98,6 +97,7 @@ Welke specificaties en eisen stelt het bedrijf aan de oplevering?
 De buurtcampus wil in geen grauwe kleur-style terugzien. Daarnaast vinden ze het
 belangrijk om elkaar vaker te zien tijden de ontwikkling, zodat de lijntjes kort worden
 gehouden en brainstorm sessies. 
+<br>
 
 Zijn er obstakels denkbaar die extern liggen?
 Teamlid Tessa: 12 oktober is de laatste dag binnen deze sprint dat zij aanwezig is. Haar
@@ -109,14 +109,14 @@ dit project mensen verbinden doormiddel van de stekjesbieb, zodat bewoners in co
 gekomen door bijvoorbeeld het ruilen van een plantje, elkaar tips geven over de voeding van
 de plant, zodat de plant een tweede leven krijgt. Dit project wil de campus uiteindelijk
 cadeau geven aan de buurt.
+<br>
 
 Relatie met andere projecten
-
 Dit project is onderdeel van buurtcampusoost.nl, wellicht dat in de toekomst een apart
 domein aangemaakt zal worden voor dit project.
 
 <br>
-## Feedback opdrachtgever
+##Feedback opdrachtgever
 _**Hier staat de feedback weergegeven van de opdrachtgever en de onderlinge afspraken:**_
                                       
 <img width="500" alt="Screenshot 2022-09-30 at 17 00 34" src="https://user-images.githubusercontent.com/106346778/193298958-d63db64a-98f7-4157-ad63-1cc807ee184c.png">
@@ -132,14 +132,8 @@ _**Gedurende het project heb ik gewerkt met het planningsbord om structuur, tijd
 
 
 
-GEDRAG CRITIREA 
-1. Probleemoplossend vermogen: Je analyseert een vraag en volgt de aangeboden oplossingsrichting.
-_In de eerste week van Sprint 2 "The Client" hebben wij ieder een (user storie) als opdracht gekregen. Ik heb gekozen voor het ruilproces, omdat ik in deze user storie meteen op ideeën ben gekomen. Tijdens de stand-up met de Buurtcampus was alles erg duidelijk, maar achteraf was er geen content aangeleverd waardoor het ontwerp proces deels verstoord werd. Ik heb besloten op in deze fasen verder te gaan met de informatie wat ik had en hierdoor loopt mijn planning weer als behoren. Doordat in de eerste opdracht van sprint 2 de stappen heb doorlopen van de opdracht merk ik al dat ik niet te lang blijf vasthangen in processen. Het zorgt voor meer rust maar tegelijkertijd moet ik weer omschakelen omdat ik gewend ben om alles naar mijn eigen visie perfect in te leveren._
 
 
-Deze opdracht is done als:
- Er is een volledige debriefing geschreven voor de opdrachtgever
- De feedback van de opdrachtgever op de (eerste) debriefing is beschreven
- De briefing en debriefing is gedocumenteerd in de Readme van de leertaak
+
 
 
