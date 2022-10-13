@@ -34,7 +34,7 @@ Melanie Verhoef: projectleider, ( ma, di, woe) m.d.verhoef@hva.nl 06-2115 8019
 **De opdrachtgever:**
 De Buurtcampus is een plek waar iedereen zich welkom en uitgenodigd voelt om kennis op
 te doen, te ontwikkelen en te delen. Met als missie samen de buurt duurzamer, gezonder en
-exclusiever maken. Daarnaast bundelt de Buurtcampus Oost projecten van HvA, OBA en
+inclusiever maken. Daarnaast bundelt de Buurtcampus Oost projecten van HvA, OBA en
 kennispartners en maakt deze zichtbaar voor de buurt. De projecten worden uitgevoerd door
 Studenten 
 <br> 
@@ -119,12 +119,14 @@ Dit project is onderdeel van buurtcampusoost.nl, wellicht dat in de toekomst een
 domein aangemaakt zal worden voor dit project.
 <br>
 
-## Feedback opdrachtgever
-Hier staat de feedback weergegeven van de opdrachtgever en de onderlinge afspraken:
-                                      
+## 1e Feedback opdrachtgever
+Hier staat de feedback weergegeven van de opdrachtgever en de onderlinge afspraken. De feedback is aangepast in de Debriefing.
 <img width="500" alt="Screenshot 2022-09-30 at 17 00 34" src="https://user-images.githubusercontent.com/106346778/193298958-d63db64a-98f7-4157-ad63-1cc807ee184c.png">
 
-
+## 2e Feedback opdrachtgever
+Hier staat de feedback van mijn wireframe weergegeven van de opdrachtgever.
+<img width="300" alt="Screenshot 2022-10-13 at 16 31 38" src="https://user-images.githubusercontent.com/106346778/195625518-ac33c536-de9c-414f-b7cb-a0c9974ee5dd.png">
+<img width="300" alt="Screenshot 2022-10-13 at 16 31 29" src="https://user-images.githubusercontent.com/106346778/195625529-614c4cc3-0c40-43a1-986e-ae079f270067.png">
 
 
 
