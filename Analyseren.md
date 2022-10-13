@@ -119,7 +119,7 @@ Dit project is onderdeel van buurtcampusoost.nl, wellicht dat in de toekomst een
 domein aangemaakt zal worden voor dit project.
 <br>
 
-##Feedback opdrachtgever
+## Feedback opdrachtgever
 Hier staat de feedback weergegeven van de opdrachtgever en de onderlinge afspraken:
                                       
 <img width="500" alt="Screenshot 2022-09-30 at 17 00 34" src="https://user-images.githubusercontent.com/106346778/193298958-d63db64a-98f7-4157-ad63-1cc807ee184c.png">
