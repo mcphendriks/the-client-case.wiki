@@ -126,6 +126,7 @@ Hier staat de feedback weergegeven van de opdrachtgever en de onderlinge afsprak
 ## 2e Feedback opdrachtgever
 Hier staat de feedback van mijn wireframe weergegeven van de opdrachtgever.
 <img width="300" alt="Screenshot 2022-10-13 at 16 31 38" src="https://user-images.githubusercontent.com/106346778/195625518-ac33c536-de9c-414f-b7cb-a0c9974ee5dd.png">
+<br>
 <img width="300" alt="Screenshot 2022-10-13 at 16 31 29" src="https://user-images.githubusercontent.com/106346778/195625529-614c4cc3-0c40-43a1-986e-ae079f270067.png">
 
 
