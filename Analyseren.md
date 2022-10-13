@@ -101,7 +101,7 @@ belangrijk om elkaar vaker te zien tijden de ontwikkling, zodat de lijntjes kort
 gehouden en brainstorm sessies. 
 <br>
 
-Zijn er obstakels denkbaar die extern liggen?
+***Zijn er obstakels denkbaar die extern liggen?***
 Teamlid Tessa: 12 oktober is de laatste dag binnen deze sprint dat zij aanwezig is. Haar
 aandeel in dit project zal voor die tijd af/ingeleverd moeten zijn. Daarnaast kunnen gebreken
 aan de laptop invloed hebben op het proces.
