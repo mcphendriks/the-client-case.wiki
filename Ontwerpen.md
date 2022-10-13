@@ -1,8 +1,9 @@
 In de Ontwerpfase bevinden zich idee-schetsen, customer journey, breakdown chart, wireflows, navigatiestructuur en layouts.
 
 ## User Story
-Tijdens deze fase heb ik samen met een klasgenoot geanalyseerd wat de onderstaande user story precies betekend. Als ik deze user story analyseer, denk ik aan een overzichtspagina waar je een afbeelding kan uploaden, een click functie en een chatbox voor contact te leggen. Ook voor voorkom je met ruilen van plantjes klimaat impact. 
-* USER STORY: Als buurtbewoner van Amsterdam-Oost wil ik kunnen zien welke stekjes momenteel in de stekjeskast zitten, zodat ik kan overwegen een stekje in te ruilen
+Tijdens deze fase heb ik samen met een klasgenoot geanalyseerd wat de onderstaande user story precies betekend. Als ik deze user story analyseer, denk ik aan een overzichtspagina waar je een afbeelding kan uploaden, een click functie en een chatbox voor contact te leggen. Ook  voorkom je met ruilen van plantjes klimaat impact. 
+
+**USER STORY: Als buurtbewoner van Amsterdam-Oost wil ik kunnen zien welke stekjes momenteel in de stekjeskast zitten, zodat ik kan overwegen een stekje in te ruilen**
 
 ## 8 LoFi-schetsen
 
