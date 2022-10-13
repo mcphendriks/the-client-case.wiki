@@ -8,7 +8,9 @@ In de analysefase inventariseer ik wat er moet gebeuren om een taak uit te voere
 ## Mindmap
 
 _**Onderstaand staan een aantal mindmaps voor de briefing weergegeven, hierin staat zoveel mogelijk informatie, vragen voor de opdrachtgever.**_
+
 <img width="300" alt="Screenshot 2022-09-23 at 10 18 08" src="https://user-images.githubusercontent.com/106346778/192576778-6a05e2ac-9223-4495-878d-f64faebe2ec2.jpg">
+
 In deze mindmap heb ik een aantal vragen voorbereid zoals het opvragen van contactgegevens, welke eisen ze hanteren, achtergrondinformatie en wat de doelstellingen zijn. 
 <br>
 <img width="300" alt="Screenshot 2022-09-23 at 10 18 08" src="https://user-images.githubusercontent.com/106346778/192576812-21a026f0-a901-4a83-8d4b-ff1e4cbe0de0.jpg">
