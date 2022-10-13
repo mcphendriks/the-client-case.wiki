@@ -105,7 +105,8 @@ gehouden en brainstorm sessies.
 Teamlid Tessa: 12 oktober is de laatste dag binnen deze sprint dat zij aanwezig is. Haar
 aandeel in dit project zal voor die tijd af/ingeleverd moeten zijn. Daarnaast kunnen gebreken
 aan de laptop invloed hebben op het proces.
-Gebruikers van het eindresultaat
+
+***Gebruikers van het eindresultaat***
 De online webpagina is bedoeld voor de buurtbewoners uit Amsterdam. De campus wil met
 dit project mensen verbinden doormiddel van de stekjesbieb, zodat bewoners in contact
 gekomen door bijvoorbeeld het ruilen van een plantje, elkaar tips geven over de voeding van
@@ -113,13 +114,13 @@ de plant, zodat de plant een tweede leven krijgt. Dit project wil de campus uite
 cadeau geven aan de buurt.
 <br>
 
-Relatie met andere projecten
+***Relatie met andere projecten***
 Dit project is onderdeel van buurtcampusoost.nl, wellicht dat in de toekomst een apart
 domein aangemaakt zal worden voor dit project.
-
 <br>
+
 ##Feedback opdrachtgever
-_**Hier staat de feedback weergegeven van de opdrachtgever en de onderlinge afspraken:**_
+Hier staat de feedback weergegeven van de opdrachtgever en de onderlinge afspraken:
                                       
 <img width="500" alt="Screenshot 2022-09-30 at 17 00 34" src="https://user-images.githubusercontent.com/106346778/193298958-d63db64a-98f7-4157-ad63-1cc807ee184c.png">
 
